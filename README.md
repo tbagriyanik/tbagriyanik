@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @tbagriyanik
 - 👀 I’m interested in pc programming, web design and game development
-- 📫 How to reach me http://yunus.sf.net
 - Portfolio http://tarikbagriyanik.netlify.app
 
 <!---
